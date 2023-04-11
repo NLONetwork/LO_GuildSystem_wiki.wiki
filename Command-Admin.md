@@ -543,7 +543,7 @@ guildsystem.admin
 ##### 説明
 ギルドチャットに表示される接頭辞を設定します。  
 ※ N8ChatCasterプラグインが利用可能な時のみ  
-※ 接頭辞をリセットしたい場合は、`resetPrefix` コマンドを使用してください。
+※ 接頭辞をリセットしたい場合は、[resetPrefix](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-setprefix-%E6%8E%A5%E9%A0%AD%E8%BE%9E) コマンドを使用してください。
 
 ##### 権限
 ```
