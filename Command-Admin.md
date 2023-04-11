@@ -47,10 +47,12 @@
 * [/guildsystem unloadExtension (拡張)](#guildsystem-unloadextension-%E6%8B%A1%E5%BC%B5)
 * [/guildsystem reloadExtension (拡張)](#guildsystem-reloadextension-%E6%8B%A1%E5%BC%B5)
 
-#### その他
-* [/guildsystem info](#guildsystem-info)
+#### アイテム
 * [/guildsystem exportItem (ファイル)](#guildsystem-exportitem-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB)
 * [/guildsystem giveExportedItem (ファイル)](#guildsystem-giveexporteditem-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB)
+
+#### その他
+* [/guildsystem info](#guildsystem-info)
 * [/guildsystem reload](#guildsystem-reload)
 
 ***
@@ -421,7 +423,7 @@ guildsystem.admin
     - プレイヤーの MCID (オンラインのみ)
 
 ##### 説明
-指定プレイヤーにギルドの招待を送ります。
+指定プレイヤーにギルドの招待を送ります。  
 プレイヤーが招待を確認したあと、ギルドに参加します。
 
 ##### 権限
@@ -542,8 +544,8 @@ guildsystem.admin
 
 ##### 説明
 ギルドチャットに表示される接頭辞を設定します。  
-※ N8ChatCasterプラグインが利用可能な時のみ  
-※ 接頭辞をリセットしたい場合は、[resetPrefix](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-setprefix-%E6%8E%A5%E9%A0%AD%E8%BE%9E) コマンドを使用してください。
+※ 接頭辞をリセットしたい場合は、[resetPrefix](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-setprefix-%E6%8E%A5%E9%A0%AD%E8%BE%9E) コマンドを使用してください。  
+※ N8ChatCasterプラグインが利用可能な時のみ
 
 ##### 権限
 ```
@@ -659,7 +661,7 @@ guildsystem.admin
 
 ##### 説明
 指定された拡張機能をファイルからロードします。  
-※ 拡張機能については、... を参照してください。
+※ 拡張機能については、[[拡張機能|Extension]] を参照してください。
 
 
 ##### 権限
