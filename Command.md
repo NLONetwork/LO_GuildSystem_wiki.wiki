@@ -4,7 +4,7 @@
 * [管理者コマンド](https://github.com/NLONetwork/LO_GuildSystem_wiki/wiki/Command---Admin)
 
 ***
-## 役職順
+## 役職別
 #### 一般向け
 
 * /myrank
@@ -37,7 +37,7 @@
 * /guild setup autoTax
 
 ***
-## 種類順
+## 種類別
 #### 情報表示
 * /myrank
 * /mycoin
