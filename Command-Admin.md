@@ -68,6 +68,7 @@ guildsystem.player.list
 guildsystem.admin
 ```
 
+***
 ### /guildsystem user (プレイヤー)
 ##### 引数
 - `プレイヤー`
@@ -93,6 +94,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem getRank (プレイヤー)
 ##### 引数
 - `プレイヤー`
@@ -110,6 +112,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem setRank (プレイヤー) (数値)
 ##### 引数
 - `プレイヤー`
@@ -134,6 +137,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem addExp (プレイヤー) (数値)
 ##### 引数
 - `プレイヤー`
@@ -158,6 +162,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem getCoin (プレイヤー)
 ##### 引数
 - `プレイヤー`
@@ -175,6 +180,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem setCoin (プレイヤー) (数値)
 ##### 引数
 - `プレイヤー`
@@ -198,6 +204,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem addCoin (プレイヤー) (数値)
 ##### 引数
 - `プレイヤー`
@@ -221,6 +228,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem removeCoin (プレイヤー) (数値)
 ##### 引数
 - `プレイヤー`
@@ -244,6 +252,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem listGuilds
 ##### 説明
 アクティブ時間順にギルドを一覧し、ギルドランクと最終アクティブ時間を表示します。  
@@ -257,6 +266,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem createGuild (ギルド) (リーダー)
 ##### 引数
 - `ギルド`
@@ -280,6 +290,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem deleteGuild (ギルド)
 ##### 引数
 - `ギルド`
@@ -304,6 +315,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) kick (メンバー)
 ##### 引数
 - `ギルド`
@@ -327,6 +339,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) resignLeader
 ##### 引数
 - `ギルド`
@@ -349,6 +362,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) setLeader (メンバー)
 ##### 引数
 - `ギルド`
@@ -373,6 +387,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) setSubLeader (メンバー)
 ##### 引数
 - `ギルド`
@@ -397,6 +412,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) invite (プレイヤー)
 ##### 引数
 - `ギルド`
@@ -417,6 +433,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) info
 ##### 引数
 - `ギルド`
@@ -443,6 +460,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) addCoin (数値)
 ##### 引数
 - `ギルド`
@@ -466,6 +484,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) removeCoin (数値)
 ##### 引数
 - `ギルド`
@@ -489,6 +508,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) setCoin (数値)
 ##### 引数
 - `ギルド`
@@ -512,6 +532,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) setPrefix (接頭辞)
 ##### 引数
 - `ギルド`
@@ -533,6 +554,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) resetPrefix (接頭辞)
 ##### 引数
 - `ギルド`
@@ -551,6 +573,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) autoTax (コイン数) [日数]
 ##### 引数
 - `ギルド`
@@ -573,6 +596,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) sendMail (メッセージ...)
 ##### 引数
 - `ギルド`
@@ -592,6 +616,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem guild (ギルド) leaderLockDays (日数)
 ##### 引数
 - `ギルド`
@@ -612,6 +637,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem listExtensions
 ##### 説明
 ロードされている拡張機能の一覧を表示します。
@@ -625,6 +651,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem loadExtension (ファイル)
 ##### 引数
 - `ファイル`
@@ -644,6 +671,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem unloadExtension (拡張)
 ##### 引数
 - `拡張`
@@ -661,6 +689,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem reloadExtension (拡張)
 ##### 引数
 - `拡張`
@@ -678,6 +707,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem info
 ##### 説明
 ギルドシステムのプラグイン情報と設定内容の一部を表示します。  
@@ -691,6 +721,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem exportItem (ファイル)
 ##### 引数
 - `ファイル`
@@ -711,6 +742,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem giveExportedItem (ファイル)
 ##### 引数
 - `ファイル`
@@ -730,6 +762,7 @@ guildsystem.admin
 ```
 
 
+***
 ### /guildsystem reload
 ##### 説明
 ギルドシステムのプラグイン設定を再読み込みします。  
