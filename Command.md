@@ -1,8 +1,6 @@
 ## コマンド一覧
-
-* [役職順](https://github.com/NLONetwork/LO_GuildSystem_wiki/wiki/Command#%E5%BD%B9%E8%81%B7%E9%A0%86)
-* 種類順
-* アルファベット順
+* [役職別](https://github.com/NLONetwork/LO_GuildSystem_wiki/wiki/Command#%E5%BD%B9%E8%81%B7%E5%88%A5)
+* [種類別](https://github.com/NLONetwork/LO_GuildSystem_wiki/wiki/Command#%%E7%A8%AE%E9%A1%9E%E5%88%A5)
 * [管理者コマンド](https://github.com/NLONetwork/LO_GuildSystem_wiki/wiki/Command---Admin)
 
 ***
@@ -28,13 +26,49 @@
 
 #### ギルドサブリーダー以上のメンバー
 * /guild kick
-* /guild setup
-* /guild setPrefix
-* /guild resetPrefix
+* /guild setup setPrefix
+* /guild setup resetPrefix
 
 #### ギルドリーダーのみ
 * /guild resignLeader
 * /guild setSubLeader
-* /guild setPosition
-* /guild flag
-* /guild autoTax
+* /guild setup setPosition
+* /guild setup flag
+* /guild setup autoTax
+
+***
+## 種類順
+#### 情報表示
+* /myrank
+* /mycoin
+* /ranktop
+* /guild help
+* /guild info
+* /guild list
+* /guild top
+* /guild coinTop
+
+#### ギルド
+* /guild join
+* /guild invite
+* /guild leave
+* /guild payCoin
+* /guild quest
+
+#### チャット
+* /guild chat
+* /guild setup setPrefix
+* /guild setup resetPrefix
+
+#### メンバー
+* /guild kick
+* /guild resignLeader
+* /guild setSubLeader
+
+#### ギルド領地
+* /guild setup setPosition
+* /guild setup flag
+
+#### その他
+* /guild setup autoTax
+
