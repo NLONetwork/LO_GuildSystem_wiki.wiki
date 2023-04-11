@@ -1,6 +1,6 @@
 ## コマンド一覧
 
-* [役職順](https://github.com/NLONetwork/LO_GuildSystem_wiki/wiki/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89/_edit#%E5%BD%B9%E8%81%B7%E9%A0%86)
+* [役職順](https://github.com/NLONetwork/LO_GuildSystem_wiki/wiki/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89#%E5%BD%B9%E8%81%B7%E9%A0%86)
 * 種類順
 * アルファベット順
 * [管理者コマンド](https://github.com/NLONetwork/LO_GuildSystem_wiki/wiki/Command---Admin)
