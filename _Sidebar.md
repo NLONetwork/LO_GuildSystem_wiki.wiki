@@ -3,3 +3,6 @@
 * [[管理者コマンド|Command-Admin]]
 * [[設定ファイル|Configuration]]
   * [[etc]]
+* [[拡張機能|Extension]]
+  * [[BukkitJS]]
+* [[連携用API|GuildSystem-API]]
