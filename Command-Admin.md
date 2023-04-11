@@ -1,4 +1,11 @@
 ## コマンド一覧
+※ 引数の記号について  
+`( )` ･･･ 必須  
+`[ ]` ･･･ オプション  
+`< >` ･･･ いずれかの値を指定、または省略できます。
+
+***
+## 種類別
 #### プレイヤー
 * /guildsystem listPlayers
 * /guildsystem user (プレイヤー)
@@ -27,7 +34,7 @@
 * /guildsystem guild (ギルド) setCoin (数値)
 * /guildsystem guild (ギルド) setPrefix (接頭辞)
 * /guildsystem guild (ギルド) removePrefix
-* /guildsystem guild (ギルド) autoTax (コイン数) (日数)
+* /guildsystem guild (ギルド) autoTax (コイン数) [日数]
 * /guildsystem guild (ギルド) sendMail (メッセージ...)
 * /guildsystem guild (ギルド) leaderLockDays (日数)
 
