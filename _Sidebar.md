@@ -1,6 +1,5 @@
-* [[Home]]
-* [[Command]]
-  * [General](https://github.com/NLONetwork/LO_GuildSystem_wiki/wiki/Command-General)
-  * [Admin](https://github.com/NLONetwork/LO_GuildSystem_wiki/wiki/Command-Admin)
-* [[Configuration]]
+* [[ホーム|Home]]
+* [[一般コマンド|Command-General]]
+* [[管理者コマンド|Command-Admin]]
+* [[設定ファイル|Configuration]]
   * [[etc]]
