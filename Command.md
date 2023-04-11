@@ -47,10 +47,12 @@
 * /guild top
 * /guild coinTop
 
-#### ギルド
+#### ギルド 1
 * /guild join
 * /guild invite
 * /guild leave
+
+#### ギルド 2
 * /guild payCoin
 * /guild quest
 
