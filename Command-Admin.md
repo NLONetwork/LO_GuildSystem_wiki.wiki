@@ -278,7 +278,7 @@ guildsystem.admin
 - `リーダー`
     - リーダーに設定するプレイヤーの MCID または UUID (オフライン可)
 - `スキルツリー`
-    - スキルツリー名 (省略可)
+    - スキルツリー名 (省略可) <sub>(v1.3.0 以上で追加予定)</sub>
 
 ##### 説明
 新しいギルドを作成します。  
@@ -428,7 +428,8 @@ guildsystem.admin
 
 ##### 説明
 ギルドのスキルツリーを変更します。  
-獲得しているスキルは全て削除されます。
+獲得しているスキルは全て削除されます。  
+<sub>(v1.3.0 以上で追加予定)</sub>
 
 このコマンドにより以下の処理が実行されます：  
 ・[GuildSkilltreeChangeEvent](https://github.com/NLONetwork/LO_GuildSystem/blob/master/src/main/java/com/gmail/necnionch/myplugin/guildsystem/bukkit/events/GuildSkilltreeChangeEvent.java)  
