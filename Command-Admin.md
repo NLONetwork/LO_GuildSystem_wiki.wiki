@@ -20,9 +20,10 @@
 * [/guildsystem addCoin (プレイヤー) (数値)](#guildsystem-addcoin-%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC-%E6%95%B0%E5%80%A4)
 * [/guildsystem removeCoin (プレイヤー) (数値)](#guildsystem-removecoin-%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC-%E6%95%B0%E5%80%A4)
 
+
 #### ギルド
 * [/guildsystem listGuilds](#guildsystem-listguilds)
-* [/guildsystem createGuild (ギルド) (リーダー)](#guildsystem-createguild-%E3%82%AE%E3%83%AB%E3%83%89-%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC)
+* [/guildsystem createGuild (ギルド) (リーダー) [スキルツリー]](#guildsystem-createguild-%E3%82%AE%E3%83%AB%E3%83%89-%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC-%E3%82%B9%E3%82%AD%E3%83%AB%E3%83%84%E3%83%AA%E3%83%BC)
 * [/guildsystem deleteGuild (ギルド)](#guildsystem-deleteguild-%E3%82%AE%E3%83%AB%E3%83%89)
 
 #### ギルド運営用
@@ -30,6 +31,7 @@
 * [/guildsystem guild (ギルド) resignLeader](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-resignleader)
 * [/guildsystem guild (ギルド) setLeader (プレイヤー)](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-setleader-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC)
 * [/guildsystem guild (ギルド) setSubLeader (プレイヤー)](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-setsubleader-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC)
+* [/guildsystem guild (ギルド) setSkilltree (スキルツリー)](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-setskilltree-%E3%82%B9%E3%82%AD%E3%83%AB%E3%83%84%E3%83%AA%E3%83%BC)
 * [/guildsystem guild (ギルド) invite (プレイヤー)](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-invite-%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC)
 * [/guildsystem guild (ギルド) info](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-info)
 * [/guildsystem guild (ギルド) addCoin (数値)](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-addcoin-%E6%95%B0%E5%80%A4)
@@ -269,12 +271,14 @@ guildsystem.admin
 
 
 ***
-### /guildsystem createGuild (ギルド) (リーダー)
+### /guildsystem createGuild (ギルド) (リーダー) [スキルツリー]
 ##### 引数
 - `ギルド`
     - 作成するギルド名
 - `リーダー`
     - リーダーに設定するプレイヤーの MCID または UUID (オフライン可)
+- `スキルツリー`
+    - スキルツリー名 (省略可)
 
 ##### 説明
 新しいギルドを作成します。  
@@ -404,6 +408,30 @@ guildsystem.admin
 このコマンドにより以下の処理が実行されます：  
 ・[GuildMemberUpdateEvent](https://github.com/NLONetwork/LO_GuildSystem/blob/master/src/main/java/com/gmail/necnionch/myplugin/guildsystem/bukkit/events/GuildMemberUpdateEvent.java)  
 ・[GuildLeaderUpdateEvent](https://github.com/NLONetwork/LO_GuildSystem/blob/master/src/main/java/com/gmail/necnionch/myplugin/guildsystem/bukkit/events/GuildLeaderUpdateEvent.java)
+
+##### 権限
+```
+guildsystem.command.guildsystem
+guildsystem.guild.manage
+# または
+guildsystem.admin
+```
+
+
+***
+### /guildsystem guild (ギルド) setSkilltree (スキルツリー)
+##### 引数
+- `ギルド`
+    - ギルド名
+- `スキルツリー`
+    - スキルツリー名
+
+##### 説明
+ギルドのスキルツリーを変更します。  
+獲得しているスキルは全て削除されます。
+
+このコマンドにより以下の処理が実行されます：  
+・[GuildSkilltreeChangeEvent](https://github.com/NLONetwork/LO_GuildSystem/blob/master/src/main/java/com/gmail/necnionch/myplugin/guildsystem/bukkit/events/GuildSkilltreeChangeEvent.java)  
 
 ##### 権限
 ```
