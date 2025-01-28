@@ -32,6 +32,8 @@
 * [/guildsystem guild (ギルド) setLeader (プレイヤー)](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-setleader-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC)
 * [/guildsystem guild (ギルド) setSubLeader (プレイヤー)](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-setsubleader-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC)
 * [/guildsystem guild (ギルド) setSkilltree (スキルツリー)](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-setskilltree-%E3%82%B9%E3%82%AD%E3%83%AB%E3%83%84%E3%83%AA%E3%83%BC)
+* [/guildsystem guild (ギルド) addSkill (スキル)](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-addskill-%E3%82%B9%E3%82%AD%E3%83%AB)
+* [/guildsystem guild (ギルド) removeSkill (スキル)](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-removeskill-%E3%82%B9%E3%82%AD%E3%83%AB)
 * [/guildsystem guild (ギルド) invite (プレイヤー)](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-invite-%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC)
 * [/guildsystem guild (ギルド) info](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-info)
 * [/guildsystem guild (ギルド) addCoin (数値)](#guildsystem-guild-%E3%82%AE%E3%83%AB%E3%83%89-addcoin-%E6%95%B0%E5%80%A4)
@@ -444,6 +446,54 @@ guildsystem.admin
 
 
 ***
+### /guildsystem guild (ギルド) addSkill (スキル)
+##### 引数
+- `ギルド`
+    - ギルド名
+- `スキル`
+    - スキル名
+
+##### 説明
+指定したスキルをギルドの獲得スキルに加えます 
+<sub>(v1.3.0 以上で追加予定)</sub>
+
+このコマンドにより以下の処理が実行されます：  
+・[GuildSkilltreeSkillAddEvent](https://github.com/NLONetwork/LO_GuildSystem/blob/master/src/main/java/com/gmail/necnionch/myplugin/guildsystem/bukkit/events/GuildSkilltreeSkillAddEvent.java)  
+
+##### 権限
+```
+guildsystem.command.guildsystem
+guildsystem.guild.manage
+# または
+guildsystem.admin
+```
+
+
+***
+### /guildsystem guild (ギルド) removeSkill (スキル)
+##### 引数
+- `ギルド`
+    - ギルド名
+- `スキル`
+    - スキル名
+
+##### 説明
+指定したスキルをギルドの獲得スキルから削除します
+<sub>(v1.3.0 以上で追加予定)</sub>
+
+このコマンドにより以下の処理が実行されます：  
+・[GuildSkilltreeSkillRemoveEvent](https://github.com/NLONetwork/LO_GuildSystem/blob/master/src/main/java/com/gmail/necnionch/myplugin/guildsystem/bukkit/events/GuildSkilltreeSkillRemoveEvent.java)  
+
+##### 権限
+```
+guildsystem.command.guildsystem
+guildsystem.guild.manage
+# または
+guildsystem.admin
+```
+
+
+***
 ### /guildsystem guild (ギルド) invite (プレイヤー)
 ##### 引数
 - `ギルド`
@@ -480,6 +530,7 @@ guildsystem.admin
 ・ギルド領地の保護フラグ  
 ・自動徴税の設定内容  
 ・リーダーロックの設定内容  
+・スキルツリーと獲得スキル数
 ・メンバーの一覧 (最終ログイン日時順)
 
 ##### 権限
