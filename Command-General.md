@@ -347,7 +347,7 @@ guildsystem.user
 ##### 説明
 ギルドチャットに表示される接頭辞を設定します。  
 
-※ 接頭辞をリセットしたい場合は、[resetPrefix](#guild-setup-%E3%82%AE%E3%83%AB%E3%83%89-resetprefix-%E6%8E%A5%E9%A0%AD%E8%BE%9E) コマンドを使用してください。  
+※ 接頭辞をリセットしたい場合は、[resetPrefix](#guild-setup-resetprefix-%E6%8E%A5%E9%A0%AD%E8%BE%9E) コマンドを使用してください。  
 ※ チャット連携ができないときは設定できません。  
 ※ 実行には権限に加え、サブリーダー以上である必要があります。
 
